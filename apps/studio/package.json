@@ -12,18 +12,18 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@sanity/icons": "^5.2.3",
+    "@sanity/icons": "^5.4.0",
     "@sanity/locale-pl-pl": "^1.2.36",
-    "@sanity/vision": "^6.22.0",
+    "@sanity/vision": "^6.25.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.22.0",
-    "styled-components": "^6.6.0"
+    "sanity": "^6.25.0",
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "typescript": "~6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
